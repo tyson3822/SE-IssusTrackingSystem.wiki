@@ -12,7 +12,7 @@ user_id,
 user_auth,
 
 
-project's_issue:
+project_issue:
 project_id,
 issue_id
 
